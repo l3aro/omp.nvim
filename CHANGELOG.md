@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.2.0] - 2026-12-11
+
+### Bug Fixes
+
+- Respect `PI_CONFIG_DIR` when installing the bridge extension and locating its socket
+
 ## [0.1.0] - 2026-08-08
 
 ### Features
